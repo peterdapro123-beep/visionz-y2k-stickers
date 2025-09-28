@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Starz Sticker Shop</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Starz</h1>
+    <p>Your Galactic Sticker Collection</p>
+  </header>
+
+  <main>
+    <section class="products">
+      <div class="product">
+        <img src="https://via.placeholder.com/150" alt="Sticker 1" />
+        <h2>Galaxy Sticker</h2>
+        <p>$3.99</p>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="https://via.placeholder.com/150" alt="Sticker 2" />
+        <h2>Moon Sticker</h2>
+        <p>$2.99</p>
+        <button>Add to Cart</button>
+      </div>
+
+      <!-- Add more products as needed -->
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Starz Stickers. All rights reserved.</p>
+  </footer>
